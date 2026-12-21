@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><meta name="theme-color" content="#f9bccb">
+<title>Admin | Abdullah Karim</title>
+<link rel="icon" href="/assets/mark.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="/admin.css">
+<script defer src="/admin.js"></script>
+</head>
+<body>
+<header><a href="/"><img src="/assets/mark.svg" width="34" height="34" alt="">Abdullah Karim</a><div><a href="/" target="_blank" rel="noopener">View site</a><button type="button" id="logout" hidden>Sign out</button></div></header>
+<main>
+  <p id="loading">Loading…</p>
+
+  <form id="login" hidden>
+    <h1>Sign in</h1>
+    <input type="text" name="username" value="admin" autocomplete="username" hidden>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <button class="solid">Sign in</button>
+  </form>
+
+  <div id="panel" hidden>
+    <h1>Videos</h1>
+    <form id="add" class="card">
+      <label for="link">Paste a video link</label>
+      <div class="row"><input id="link" inputmode="url" autocomplete="off" placeholder="https://www.youtube.com/watch?v=…" required><button type="button" id="check">Find video</button></div>
+      <p class="hint">Works with public YouTube, YouTube Shorts, Vimeo and Instagram links.</p>
+      <div id="found" hidden>
+        <div id="preview"></div>
+        <div id="fields"></div>
+        <div class="row"><button class="solid" id="save">Add to site</button><button type="button" id="cancel">Cancel</button></div>
+      </div>
+    </form>
+    <section aria-labelledby="work-h"><h2 id="work-h">My work</h2><p class="hint">Linked videos appear first under “Finished edits”. The films stored in the site itself aren’t listed here.</p><ul id="list-work"></ul></section>
+    <section aria-labelledby="fav-h"><h2 id="fav-h">Edits I love</h2><p class="hint">Other people’s videos, shown with their names.</p><ul id="list-favourites"></ul></section>
+  </div>
+  <p id="message" role="status" aria-live="polite"></p>
+</main>
+<noscript>The admin page needs JavaScript.</noscript>
+</body></html>

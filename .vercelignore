@@ -1,0 +1,14 @@
+# Local tools that visitors should not see
+README.md
+package.json
+scripts
+tests
+.local
+studio.html
+studio.js
+studio.css
+spidey.html
+portfolio-zip.js
+site-files.json
+.env*
+.DS_Store

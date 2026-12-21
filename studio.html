@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9bccb"><meta name="robots" content="noindex">
+  <title>Edit the site | Abdullah Karim</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="projects.js"></script><script defer src="portfolio-store.js"></script>
+  <script defer src="portfolio-zip.js"></script><script defer src="studio.js"></script>
+</head>
+<body>
+  <header class="top"><div class="wrap top-in"><a class="back" href="index.html">View portfolio</a><span>Abdullah Karim</span></div></header>
+  <main class="wrap">
+    <div class="intro"><div><h1>Edit your site</h1></div><p>Add films, your photo and anything else here. Drafts stay in this browser until you export the site and upload it.</p></div>
+    <div class="layout">
+      <aside><nav id="sections" aria-label="Studio sections"></nav><div class="actions">
+        <button type="button" class="primary" id="save">Save draft</button>
+        <a href="index.html?draft=1" target="_blank" rel="noopener" class="button">Preview portfolio</a>
+        <button type="button" id="export">Export website ZIP</button>
+      </div></aside>
+      <section class="panel" id="panel" aria-labelledby="section-name">
+        <div class="section-head"><div><h2 id="section-name">Profile</h2><p class="sub" id="section-help"></p></div><span id="state">Loading</span></div>
+        <div id="collection"></div>
+        <form id="editor"><div id="fields"></div></form>
+      </section>
+    </div>
+    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+    <noscript><p>Enable JavaScript to edit the portfolio.</p></noscript>
+  </main>
+</body></html>
