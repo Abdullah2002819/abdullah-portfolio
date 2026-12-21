@@ -209,8 +209,9 @@
   // While videosPaused is true in projects.js, covers show but nothing plays.
   const paused = data.videosPaused === true
   function lockFrame(frame) {
+    // No cover image either: just a marked space until the edit is ready.
     const still = make('div', 'frame locked')
-    still.append(...[...frame.childNodes].filter(node => !node.classList?.contains('play')), make('span', 'play', 'Coming soon'))
+    still.append(make('span', 'soon', 'Coming soon'))
     frame.replaceWith(still)
   }
   byId('showreel').hidden = !showreel.video || paused
