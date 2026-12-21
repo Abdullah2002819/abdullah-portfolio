@@ -209,9 +209,13 @@
   // While videosPaused is true in projects.js, covers show but nothing plays.
   const paused = data.videosPaused === true
   function lockFrame(frame) {
-    // No cover image either: just a marked space until the edit is ready.
+    // No cover image either: an empty player that says the video isn't available.
     const still = make('div', 'frame locked')
-    still.append(make('span', 'soon', 'Coming soon'))
+    still.setAttribute('role', 'img')
+    still.setAttribute('aria-label', 'Video unavailable')
+    const message = make('span', 'soon')
+    message.append(make('span', 'mark', '!'), make('b', '', 'Video unavailable'), make('small', '', 'This video isn’t available right now.'))
+    still.append(message)
     frame.replaceWith(still)
   }
   byId('showreel').hidden = !showreel.video || paused
@@ -333,7 +337,7 @@
     return button
   }))
   function renderWork() {
-    if (films.length || linked.length) byId('work-note').textContent = paused ? 'New edits are being uploaded. Message me and I’ll send you the full films.' : 'Press play and turn the sound on.'
+    if (films.length || linked.length) byId('work-note').textContent = paused ? 'Message me and I’ll send you the full films.' : 'Press play and turn the sound on.'
     renderFilms()
   }
   renderWork()
